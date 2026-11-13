@@ -17,6 +17,11 @@
 # Conference entries are grouped by year, preserving their order within each year.
 
 preprints:
+  - title: "Understanding and Mitigating Role Spoofing in LLMs"
+    url: "https://arxiv.org/abs/2610.40396"
+    authors: ["Ezra Edelman", "Benjamin L. Edelman", "Surbhi Goel", "Eran Malach"]
+    topics: ["language-models", "robustness"]
+
   - title: "LESSER: Post-Training Data Selection with Output-Layer Gradients"
     url: "https://arxiv.org/abs/2610.03702"
     authors: ["Lyuxin David Zhang", "Eric Wong", "Surbhi Goel", "Anton Xue"]
@@ -66,8 +71,8 @@ conference:
 
   - title: "Narrowing the Collaboration Gap, Probably"
     year: 2026
-    url: ""
-    authors: ["Mirah Shi", "Marcel Hussing", "Natalie Collina", "Ira Globus-Harris", "Aaron Roth", "Surbhi Goel"]
+    url: "https://arxiv.org/abs/2610.19215"
+    authors: ["Mirah Shi", "Marcel Hussing", "Ira Globus-Harris", "Natalie Collina", "Aaron Roth", "Surbhi Goel"]
     topics: ["multi-agent"]
     venue: "NeurIPS 2026"
 
