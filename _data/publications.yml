@@ -17,6 +17,12 @@
 # Conference entries are grouped by year, preserving their order within each year.
 
 preprints:
+  - title: "Tight Mistake-Abstention Tradeoffs for Sequential Prediction under Adversarial Injections"
+    url: "https://arxiv.org/abs/2611.28579"
+    alpha_beta: true
+    authors: ["Moïse Blanchard", "Ezra Edelman", "Surbhi Goel", "Shyam Narayanan", "Jialin Yu"]
+    topics: ["robustness"]
+
   - title: "Understanding and Mitigating Role Spoofing in LLMs"
     url: "https://arxiv.org/abs/2610.40396"
     authors: ["Ezra Edelman", "Benjamin L. Edelman", "Surbhi Goel", "Eran Malach"]
