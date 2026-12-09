@@ -9,6 +9,6 @@
 - id: robustness
   label: "Reliable machine learning"
 - id: multi-agent
-  label: "Alignment and human–AI collaboration"
+  label: "Alignment and multi-agent systems"
 - id: graphical-models
   label: "Learning probabilistic models"

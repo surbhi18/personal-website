@@ -29,7 +29,7 @@
   });
 
   var initial = new URLSearchParams(window.location.search).get("topic") || "";
-  if (!nav.querySelector('[data-topic="' + initial + '"]')) initial = "";
+  if (!nav.querySelector('[data-topic="' + CSS.escape(initial) + '"]')) initial = "";
   nav.hidden = false;
   apply(initial);
 })();

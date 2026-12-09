@@ -17,6 +17,12 @@
 # Conference entries are grouped by year, preserving their order within each year.
 
 preprints:
+  - title: "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture"
+    url: "https://arxiv.org/abs/2612.11677"
+    alpha_beta: true
+    authors: ["Surbhi Goel", "Meena Jagadeesan", "Michael Kearns", "Sophia Pi", "Aaron Roth"]
+    topics: ["multi-agent"]
+
   - title: "Tight Mistake-Abstention Tradeoffs for Sequential Prediction under Adversarial Injections"
     url: "https://arxiv.org/abs/2611.28579"
     alpha_beta: true
@@ -43,6 +49,9 @@ preprints:
     alpha_beta: true
     authors: ["Natalie Collina", "Surbhi Goel", "Aaron Roth", "Sikata Bela Sengupta"]
     topics: ["multi-agent"]
+    highlights:
+      - badge: "Spotlight presentation"
+        context: ", Economics for Machine Learning (EconML) Workshop, NeurIPS 2026"
 
   - title: "Personalization Aids Pluralistic Alignment Under Competition"
     url: "https://arxiv.org/abs/2602.13451"
@@ -60,11 +69,6 @@ preprints:
     highlights:
       - badge: "Spotlight presentation"
         context: ", What Can('t) Transformers Do? Workshop, NeurIPS 2025"
-
-  - title: "Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts"
-    url: "https://arxiv.org/abs/2605.02072"
-    authors: ["James Wang", "Surbhi Goel"]
-    topics: ["robustness"]
 
 conference:
   - title: "Reliable Abstention under Adversarial Injections: Tight Lower Bounds and New Upper Bounds"
@@ -459,6 +463,11 @@ conference:
         context: ", Optimization for Machine Learning (OPT-ML) Workshop, NeurIPS 2016"
 
 reports:
+  - title: "Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts"
+    url: "https://arxiv.org/abs/2605.02072"
+    authors: ["James Wang", "Surbhi Goel"]
+    topics: ["robustness"]
+
   - title: "Encoding Structural Symmetry is Key for Length Generalization in Arithmetic Tasks"
     url: "https://arxiv.org/abs/2406.01895"
     authors: ["Mahdi Sabbaghi", "George J. Pappas", "Hamed Hassani", "Surbhi Goel"]
