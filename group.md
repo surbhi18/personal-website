@@ -10,7 +10,7 @@ title: Group
 ## Current Students
 ### PhD Students
 * [Ezra Edelman](https://www.ezraedelman.com/), AWS ASSET Fellow 2025
-* [Berkan Ottlik](https://berkan.xyz/), supported by *NSF GRFP*, also the recipient of a *FAR.AI* grant  
+* [Berkan Ottlik](https://berkan.xyz/), supported by *NSF GRFP*, also the recipient of the *FAR.AI Open-Weight Pretraining Safety Accelerator* grant  
 * [Sophia Pi](https://hemlock-pi.github.io/) (co-advised with [Meena Jagadeesan](https://mjagadeesan.github.io/), [Michael Kearns](https://www.cis.upenn.edu/~mkearns/), and [Aaron Roth](https://www.cis.upenn.edu/~aaroth/)), Abel Lukens Stout Fellow 2026  
 * [Honam Wong](https://matheart.github.io/) (co-advised with [Enric Boix-Adserà](https://eboix.github.io/)), AWS ASSET Fellow 2026
 
