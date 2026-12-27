@@ -10,8 +10,8 @@ title: Group
 ## Current Students
 ### PhD Students
 * [Ezra Edelman](https://www.ezraedelman.com/), AWS ASSET Fellow 2025
-* [Berkan Ottlik](https://berkan.xyz/), supported by *NSF GRFP*  
-* [Sophia Pi](https://hemlock-pi.github.io/) (co-advised with [Meena Jagadeesan](https://mjagadeesan.github.io/), [Michael Kearns](https://www.cis.upenn.edu/~mkearns/), and [Aaron Roth](https://www.cis.upenn.edu/~aaroth/))  
+* [Berkan Ottlik](https://berkan.xyz/), supported by *NSF GRFP*, also the recipient of a *FAR.AI* grant  
+* [Sophia Pi](https://hemlock-pi.github.io/) (co-advised with [Meena Jagadeesan](https://mjagadeesan.github.io/), [Michael Kearns](https://www.cis.upenn.edu/~mkearns/), and [Aaron Roth](https://www.cis.upenn.edu/~aaroth/)), Abel Lukens Stout Fellow 2026  
 * [Honam Wong](https://matheart.github.io/) (co-advised with [Enric Boix-Adserà](https://eboix.github.io/)), AWS ASSET Fellow 2026
 
 <!-- ### Masters Student(s) -->
@@ -41,12 +41,12 @@ I am also fortunate to collaborate with several PhD students at Penn (and other 
 * [Maya Gambhir](https://mayapalgambhir.com/), now a PhD student at Princeton, also the *recipient of the 2026 Wolf-Hallac Award*
 * [Aaron Mei](https://www.linkedin.com/in/aaron-mei-513b73a2)
 * [Alyssa Nie](https://www.linkedin.com/in/alyssanie)
-* [Keshav Ramji](https://www.keshavramji.com/), now a researcher at IBM Research
+* [Keshav Ramji](https://www.keshavramji.com/), now a co-founder of All Purpose
 * [Maxon Rubin-Toles](https://www.linkedin.com/in/max-rubin-toles), now a PhD student at Harvard supported by *NSF GRFP*, also the recipient of the *2025 Computer Science Academic Award*
 * [Terry Tong](https://terrytong-git.github.io/), now a PhD student at Columbia supported by *NSF GRFP*
 * [James Wang](https://www.linkedin.com/in/jwang541), now a PhD student at Columbia
 
 ### Interns at Microsoft Research (co-mentored)
-* [Ben L. Edelman](https://benjaminedelman.com/), now a TechCongress AI Safety Fellow at the US AI Safety Institute  
+* [Ben L. Edelman](https://benjaminedelman.com/), now leads the Agent Security team at the US Center for AI Standards and Innovation (CAISI)  
 * [Bingbin Liu](https://clarabing.github.io/), now a Kempner Fellow at Harvard
-* [Nikunj Saunshi](https://www.nikunjsaunshi.com/), now a Research Scientist at Google
+* [Nikunj Saunshi](https://www.nikunjsaunshi.com/), now a Staff Research Scientist at Google DeepMind
